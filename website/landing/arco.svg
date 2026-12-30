@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <!-- Arco's own mark: an arch with a dot in its doorway and a faint inner arc. -->
+  <path d="M27,56.4 A21,21 0 0 1 69,56.4 L62,56.4 A14,14 0 0 0 34,56.4 Z" fill="#f9263e" opacity="0.31"/>
+  <path d="M6,81.6 L6,56.4 A42,42 0 0 1 90,56.4 L90,81.6 L73.2,81.6 L73.2,56.4 A25.2,25.2 0 0 0 22.8,56.4 L22.8,81.6 Z M39.6,64.8 a8.4,8.4 0 1 0 16.8,0 a8.4,8.4 0 1 0 -16.8,0 Z" fill="#f9263e"/>
+</svg>

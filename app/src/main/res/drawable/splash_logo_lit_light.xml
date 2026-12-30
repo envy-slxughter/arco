@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The system splash's icon: Arco's arch mark (110dp high in the 288dp box),
+  the dim inner arc behind the lit arch and dot. Static: the splash shows the
+  finished mark from the first frame.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+    <path
+        android:fillColor="#FF000000"
+        android:fillAlpha="0.2"
+        android:pathData="M109.62,157.75 A34.38,34.38 0 0 1 178.38,157.75 L166.92,157.75 A22.92,22.92 0 0 0 121.08,157.75 Z" />
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M75.25,199 L75.25,157.75 A68.75,68.75 0 0 1 212.75,157.75 L212.75,199 L185.25,199 L185.25,157.75 A41.25,41.25 0 0 0 102.75,157.75 L102.75,199 Z M130.25,171.5 a13.75,13.75 0 1 0 27.5,0 a13.75,13.75 0 1 0 -27.5,0 Z" />
+</vector>

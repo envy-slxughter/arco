@@ -1,0 +1,18 @@
+<!--
+  Arco's mark: an arch (a semicircular band on two short legs) with a dot in
+  the doorway and a dim inner arc. Drawn white and tinted where it is used; the
+  inner arc keeps a low alpha so it reads as unlit through the tint.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="16dp"
+    android:height="16dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.2"
+        android:pathData="M27,56.4 A21,21 0 0 1 69,56.4 L62,56.4 A14,14 0 0 0 34,56.4 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M6,81.6 L6,56.4 A42,42 0 0 1 90,56.4 L90,81.6 L73.2,81.6 L73.2,56.4 A25.2,25.2 0 0 0 22.8,56.4 L22.8,81.6 Z M39.6,64.8 a8.4,8.4 0 1 0 16.8,0 a8.4,8.4 0 1 0 -16.8,0 Z" />
+</vector>
